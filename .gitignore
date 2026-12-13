@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.db
+*.db-shm
+*.db-wal
+*.tsbuildinfo
+backend/data/
+.env
+.env.local
+*.bundle
+.DS_Store
+Thumbs.db
+
